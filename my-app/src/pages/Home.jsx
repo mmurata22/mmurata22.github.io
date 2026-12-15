@@ -264,6 +264,53 @@ const Home = () => {
           <div className="timeline-track-gray"></div>
           <div className="timeline-track-blue"></div>
 
+          {/* Project Fantasy */}
+          <div className="timeline-item">
+            <div className="timeline-marker"><div className="timeline-dot"></div></div>
+            <div className="timeline-content">
+                <div className="project-card">
+                  <h3 style={{ marginBottom: '0.2rem' }}>Project Fantasy</h3>
+                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>Game UI & Technical Art (Unreal Engine)</p>
+                  <p>- Designed gamepad/keyboard settings screens and an ability HUD for a team-built Unreal Engine action game.</p>
+                  <p>- Painted character skin weights, retextured an enemy to match the art style, and built a master decal material system for environments.</p>
+                  <p>- Collaborated across art, programming, production, and game design teams through a shared GitHub workflow.</p>
+
+                  <Link to="/work/project-fantasy" style={subtleLinkStyle}>View Project →</Link>
+                </div>
+            </div>
+          </div>
+
+          {/* Book-It Wayfinding Kiosk */}
+          <div className="timeline-item">
+            <div className="timeline-marker"><div className="timeline-dot"></div></div>
+            <div className="timeline-content">
+                <div className="project-card">
+                  <h3 style={{ marginBottom: '0.2rem' }}>Book-It: Library Wayfinding Kiosk</h3>
+                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>UX Research & UI Design</p>
+                  <p>- Conducted an on-site observation study and competitor analysis to identify how visitors search for books.</p>
+                  <p>- Created a user journey map, iterated wireframes through critique, and designed the Book-It brand and style guide.</p>
+                  <p>- Delivered a high-fidelity kiosk prototype in Figma with shelf highlighting and a "Call a Librarian" feature.</p>
+
+                  <Link to="/work/wayfinding-kiosk" style={subtleLinkStyle}>Read Case Study →</Link>
+                </div>
+            </div>
+          </div>
+
+          {/* Patient Portal */}
+          <div className="timeline-item">
+            <div className="timeline-marker"><div className="timeline-dot"></div></div>
+            <div className="timeline-content">
+                <div className="project-card">
+                  <h3 style={{ marginBottom: '0.2rem' }}>Mobile Patient Portal</h3>
+                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>UX/UI Design & Prototyping</p>
+                  <p>- Designed a mobile-first appointment booking flow for a healthcare portal concept, built around a user persona.</p>
+                  <p>- Built an interactive Figma prototype with component states, a provider carousel, and an animated confirmation.</p>
+
+                  <Link to="/work/patient-portal" style={subtleLinkStyle}>Read Case Study →</Link>
+                </div>
+            </div>
+          </div>
+
           {/* Ourion */}
           <div className="timeline-item">
             <div className="timeline-marker"><div className="timeline-dot"></div></div>

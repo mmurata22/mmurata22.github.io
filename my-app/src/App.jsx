@@ -18,6 +18,9 @@ import Ourion from './pages/Ourion';
 import BAMBUXR from './pages/BAMBUXR';
 import Sera from './pages/Sera';
 import SportsIcons from './pages/SportsIcons';
+import WayfindingKiosk from './pages/WayfindingKiosk';
+import PatientPortal from './pages/PatientPortal';
+import ProjectFantasy from './pages/ProjectFantasy';
 import GalleryView from './pages/GalleryView';
 import NotFound from "./pages/NotFound";
 
@@ -46,6 +49,10 @@ function App() {
         <Route path="/work/unisource" element={<UniSource />} />
         <Route path="/work/ourion" element={<Ourion />} />
         <Route path="/work/bambuxr" element={<BAMBUXR />} />
+
+        <Route path="/work/wayfinding-kiosk" element={<WayfindingKiosk />} />
+        <Route path="/work/patient-portal" element={<PatientPortal />} />
+        <Route path="/work/project-fantasy" element={<ProjectFantasy />} />
 
         <Route path="/work/sports-icons" element={<SportsIcons />} />
         <Route path="/work/gallery/:id" element={<GalleryView />} />

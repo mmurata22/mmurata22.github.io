@@ -62,6 +62,8 @@ const About = () => {
           <h4>Education</h4>
           <p>Lehigh University</p>
           <p style={{ fontSize: '0.9rem', color: '#666', fontWeight: 'normal' }}>B.S. Computer Science</p>
+          <p style={{ marginTop: '0.75rem' }}>Dallas College</p>
+          <p style={{ fontSize: '0.9rem', color: '#666', fontWeight: 'normal' }}>UX/UI Design & Game Design Coursework</p>
         </div>
         <div className="spec-item">
           <h4>Location</h4>
@@ -103,7 +105,8 @@ const About = () => {
             <ul style={{ paddingLeft: '1.2rem', lineHeight: '1.8', color: '#555' }}>
               <li>Blender (Modeling & Anim)</li>
               <li>Adobe Illustrator / PS</li>
-              <li>Figma</li>
+              <li>Figma / FigJam (Prototyping & Design Systems)</li>
+              <li>Unreal Engine</li>
               <li>Oculus/Meta Quest Dev</li>
             </ul>
           </div>
@@ -113,6 +116,7 @@ const About = () => {
             <ul style={{ paddingLeft: '1.2rem', lineHeight: '1.8', color: '#555' }}>
               <li>Computer Vision (OpenCV)</li>
               <li>Data Visualization</li>
+              <li>User Research & Journey Mapping</li>
               <li>Academic Writing</li>
               <li>Agile / Scrum</li>
             </ul>

@@ -16,6 +16,12 @@ import Chocolate from '../assets/DeGuzmanMurata_Product_Label_Design.png';
 import VerifySources from '../assets/Poster.png';
 import KabelSpecimen from '../assets/Kabel_Specimen.png';
 import BambuXrFrontPage from '../assets/BAMBUXRFrontPage.png';
+import KioskHero from '../assets/kiosk-hero.jpg';
+import PortalHome from '../assets/bi-screen-1.jpg';
+import FantasyUI from '../assets/fantasy-ui-2.jpg';
+import GalleryLanding from '../assets/gallery-landing-page.jpg';
+import GalleryMagazine from '../assets/gallery-magazine.jpg';
+import GalleryUIKit from '../assets/gallery-ui-kit.jpg';
 
 // --- GALLERY ASSETS ---
 // Import your gallery images here
@@ -109,6 +115,24 @@ const Work = () => {
       title: 'Kabel Type Specimen',
       caption: 'Typographic research and layouts focused on Rudolf Koch’s typefaces.',
       img: KabelSpecimen
+    },
+    {
+      id: 'Lattice-Landing-Page',
+      title: 'Lattice Landing Page',
+      caption: 'High-fidelity landing page in Figma for a bracelet brand that funds wildlife rescue.',
+      img: GalleryLanding
+    },
+    {
+      id: 'Interactive-Magazine-Spread',
+      title: 'Interactive Magazine Spread',
+      caption: 'Two-page interactive digital magazine spread prototyped in Figma.',
+      img: GalleryMagazine
+    },
+    {
+      id: 'UI-Kit',
+      title: 'UI Kit',
+      caption: 'Reusable buttons, typography, and components for a board-based social app, built in Figma.',
+      img: GalleryUIKit
     }
   ];
 
@@ -285,6 +309,57 @@ const Work = () => {
                 using Oculus headsets and Unity.
               </p>
               <span className="read-more">View Works →</span>
+            </div>
+          </Link>
+
+        </div>
+
+        {/* UX/UI & GAME DESIGN */}
+        <h2 style={categoryHeaderStyle}>UX/UI & Game Design</h2>
+        <div className="work-list">
+
+          <Link to="/work/wayfinding-kiosk" className="wide-card">
+            <div className="wide-card-image">
+              <img src={KioskHero} alt="Book-It library wayfinding kiosk" />
+            </div>
+            <div className="wide-card-content">
+              <h3>Book-It: Library Wayfinding Kiosk</h3>
+              <span className="role-tag">UX Research & UI Design (Figma)</span>
+              <p>
+                A touchscreen kiosk that finds a book and highlights its shelf on a library map. Built from
+                on-site observation through journey mapping, wireframes, branding, and high-fidelity prototype.
+              </p>
+              <span className="read-more">View Case Study →</span>
+            </div>
+          </Link>
+
+          <Link to="/work/patient-portal" className="wide-card">
+            <div className="wide-card-image">
+              <img src={PortalHome} alt="Mobile patient portal home screen" />
+            </div>
+            <div className="wide-card-content">
+              <h3>Mobile Patient Portal</h3>
+              <span className="role-tag">UX/UI Design & Prototyping (Figma)</span>
+              <p>
+                A mobile-first healthcare portal concept that lets patients find a provider, pick an open time,
+                and book an appointment in a few taps.
+              </p>
+              <span className="read-more">View Case Study →</span>
+            </div>
+          </Link>
+
+          <Link to="/work/project-fantasy" className="wide-card">
+            <div className="wide-card-image">
+              <img src={FantasyUI} alt="Project Fantasy keyboard controls settings screen" />
+            </div>
+            <div className="wide-card-content">
+              <h3>Project Fantasy</h3>
+              <span className="role-tag">Game UI & Technical Art (Unreal Engine)</span>
+              <p>
+                Team-built Unreal Engine action game. I designed settings and HUD screens, painted skin weights, retextured
+                an enemy, built decal materials, and designed a level.
+              </p>
+              <span className="read-more">View Project →</span>
             </div>
           </Link>
 
