@@ -46,7 +46,7 @@ const SSI = () => {
         </div>
         <div className="spec-item">
           <h4>Tools</h4>
-          <p>Unity (C#), Oculus Rift, Illustrator</p>
+          <p>Unity (C#), HTC Vive, Meta Quest 2, Oculus Rift, Illustrator</p>
         </div>
         <div className="spec-item">
           <h4>Context</h4>

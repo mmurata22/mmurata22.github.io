@@ -15,7 +15,7 @@ const RIVR = () => {
 
       {/* --- HERO HEADER --- */}
       <header className="case-study-hero">
-        <span className="client-name">Lehigh University / RIVR Lab</span>
+        <span className="client-name">Lehigh University / RiVR Lab</span>
         <h1 className="page-title">Research in Immersive Virtual Reality</h1>
         <p className="lead-text">
           A dual-platform initiative: Designing immersive VR simulations for STEM education 

@@ -5,16 +5,26 @@ import { initGradient } from '../js/gradient-animation';
 
 // --- ASSETS ---
 import ssiThumb from '../assets/GrayWhiteUI.png'; 
-import seraThumb from '../assets/seradashboard.png'; 
+import seraThumb from '../assets/seradashboard.png';
+import kioskThumb from '../assets/kiosk-hero.jpg';
+import fantasyThumb from '../assets/fantasy-ranger-ingame.jpg';
 
 const caseStudies = [
   {
     id: 'sera',
     title: 'Sera Financial',
-    category: 'Frontend Architecture • Data Viz',
-    image: seraThumb, 
+    category: 'Frontend Development • Data Viz',
+    image: seraThumb,
     link: '/work/sera',
     color: '#ebf4ff'
+  },
+  {
+    id: 'wayfinding-kiosk',
+    title: 'Book-It: Library Wayfinding Kiosk',
+    category: 'UX Research • UI Design',
+    image: kioskThumb,
+    link: '/work/wayfinding-kiosk',
+    color: '#eeeff4'
   },
   {
     id: 'ssi',
@@ -23,6 +33,47 @@ const caseStudies = [
     image: ssiThumb,
     link: '/work/ssi',
     color: '#e3e3e3'
+  },
+  {
+    id: 'project-fantasy',
+    title: 'Project Fantasy',
+    category: 'Game UI • Technical Art',
+    image: fantasyThumb,
+    link: '/work/project-fantasy',
+    color: '#2b2f3a'
+  }
+];
+
+const experience = [
+  {
+    org: 'Sera.io',
+    role: 'Frontend Web Developer Intern',
+    summary: 'Built React/TypeScript features for a smart budgeting platform, including onboarding flows, analytics dashboards, and a landing page redesign.',
+    link: '/work/sera'
+  },
+  {
+    org: 'Nano|Human Interfaces Lab @ Lehigh University',
+    role: 'VR Software Engineer & Co-Lab Manager',
+    summary: 'Built a HoloLens mixed reality training simulation for lab microscopes and AR visualizations that supported faculty grant applications.',
+    link: '/work/nhi'
+  },
+  {
+    org: 'Stereotyping Social Interactions Lab (SSI)',
+    role: 'VR Software Engineer & Researcher',
+    summary: 'Built Unity VR environments for social psychology research and designed the onboarding UI that guides non-gamers through each study.',
+    link: '/work/ssi'
+  },
+  {
+    org: 'Research in Virtual Reality Lab (RiVR)',
+    role: 'VR Educational Simulation Developer',
+    summary: 'Ported environmental education simulations from WebGL and Quest 1 to modern Quest headsets, and maintained the lab website.',
+    link: '/work/rivr'
+  },
+  {
+    org: 'FUKUSHIMA Lab, Nagoya Institute of Technology',
+    role: 'International Computer Graphics Researcher',
+    summary: 'Reproduced and validated Gaussian Fourier Pyramid image-filtering algorithms in MATLAB and presented the findings to research labs in Japan.',
+    link: '/work/fukushima'
   }
 ];
 
@@ -172,176 +223,30 @@ const Home = () => {
           Experience
         </h3>
 
-        <div className="timeline-wrapper" style={{ marginBottom: '6rem' }}>
+        <div className="timeline-wrapper" style={{ marginBottom: '4rem' }}>
           <div className="timeline-track-gray"></div>
           <div className="timeline-track-blue"></div>
 
-          {/* Sera.io */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
+          {experience.map((job) => (
+            <div className="timeline-item" key={job.org}>
+              <div className="timeline-marker"><div className="timeline-dot"></div></div>
+              <div className="timeline-content">
                 <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>Sera.io</h3>
-                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>Frontend Web Developer</p>
-                  <p>- Developed and maintained responsive front-end features using React, TypeScript, Tailwind CSS, and Node.js, contributing to a smart budgeting platform that analyzes financial history to automate debt reduction.</p>
-                  <p>- Implemented mobile-first UI components and integrated third-party libraries (Recharts, Sonner) to support interactive tours, data visualization (e.g. pie charts), and real-time toast notifications.</p>
-                  <p>- Delivered key product features including onboarding flows, influencer analytics dashboards, and landing page redesigns, while resolving UI/UX bugs to improve application performance and usability.</p>
-                  
-                  <Link to="/work/sera" style={subtleLinkStyle}>Read Case Study →</Link>
+                  <h3 style={{ marginBottom: '0.2rem' }}>{job.org}</h3>
+                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '0.75rem', marginTop: 0 }}>{job.role}</p>
+                  <p style={{ margin: 0 }}>{job.summary}</p>
+                  {job.link && <Link to={job.link} style={subtleLinkStyle}>Read More →</Link>}
                 </div>
+              </div>
             </div>
-          </div>
-
-          {/* NHI */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
-                <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>Nano|Human Interfaces Laboratory (NHI) @ Lehigh University</h3>
-                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>VR Software Engineer & Co-Lab Manager</p>
-                  <p>- Co-managed lab operations, establishing standard operating procedures (SOPs) for version control and asset organization to streamline workflows for a multi-developer team.</p>
-                  <p>- Developed a self-guided Mixed Reality (MR) training simulation on Microsoft HoloLens for FIB and TEM microscopes, replacing manual instruction with interactive spatial lessons to reduce training overhead.</p>
-                  <p>- Created AR visualization tools using Adobe Aero to render complex atomic structures (e.g., Ni6W6C) and biological models, directly supporting successful faculty grant applications.</p>
-                  <p>- Executed end-to-end photogrammetry pipelines to digitize artifacts, applying mesh optimization techniques to convert high-poly scans into performance-ready assets for mobile AR.</p>
-                </div>
-            </div>
-          </div>
-
-          {/* SSI */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
-                <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>Stereotyping Social Interactions Laboratory (SSI)</h3>
-                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>VR Software Engineer & Researcher</p>
-                  <p>- Served as a software developer during the project's foundational phase, building high-fidelity environments ("VR Coffee Shop," "VR Dorm") in Unity (C#) to facilitate psychological research on several socially stereotyped scenarios.</p>
-                  <p>- Engineered immersive mechanics to optimize user comfort, implementing "fade-to-black" transitions to mitigate motion sickness and designing animated spatial UI for intuitive navigation.</p>
-                  <p>- Directed motion capture sessions and utilized Reallusion Character Creator to populate scenes with realistic, diverse avatars essential for valid racial study data.</p>
-                  <p>- Optimized assets for cross-platform performance, successfully deploying builds to both HTC Vive and Meta Quest 2 hardware.</p>
-                  
-                  <Link to="/work/ssi" style={subtleLinkStyle}>Read Case Study →</Link>
-                </div>
-            </div>
-          </div>
-
-          {/* RiVR */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
-                <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>Research in Virtual Reality Laboratory (RiVR)</h3>
-                   <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>VR Educational Simulation Developer</p>
-                  <p>- Aided the technical modernization of the "Lehigh Gap Story" simulation, refactoring legacy code to ensure forward compatibility from Oculus Quest 1 to Quest 3 standards.</p>
-                  <p>- Diagnosed and resolved critical errors in the PC-to-VR port of "Watershed Explorers," restoring full immersive functionality for environmental education tools.</p>
-                  <p>- Managed source control workflows via PlasticSCM, establishing data integrity protocols for distributed collaboration.</p>
-                  <p>- Maintained the lab’s digital presence via Drupal and assisted in data collection pipelines using REDCap.</p>
-                </div>
-            </div>
-          </div>
-
-          {/* FUKUSHIMA */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
-                <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>FUKUSHIMA Laboratory</h3>
-                   <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>International Computer Graphics Researcher</p>
-                  <p>- Translated existing C++ implementations of Gaussian Fourier Pyramids and Local Laplacian Pyramids into MATLAB, verifying that mathematical outputs were preserved accurately across both implementations.</p>
-                  <p>- Utilized MATLAB to validate the mathematical structures of Gaussian and Local Laplacian Pyramid algorithms, confirming correctness of underlying graphics rendering techniques.</p>
-                  <p>- Presented findings to multiple research labs, communicating complex multi-scale image processing concepts to diverse academic audiences in a cross-cultural, international environment.</p>
-                  <p>- Studied a range of multi-scale image processing methods (including Gaussian Pyramids, Laplacian Pyramids, Local Laplacian Filters, and Fast Local Laplacian Pyramids) as foundational context for the validation work.</p>
-                </div>
-            </div>
-          </div>
+          ))}
         </div>
 
-        {/* PROJECTS */}
-        <h3 style={{ textAlign: 'center', fontSize: '1.8rem', marginBottom: '3rem', fontFamily: 'Mukta, sans-serif', textTransform: 'uppercase', letterSpacing: '2px', color: '#333' }}>
-          Selected Projects
-        </h3>
-
-        <div className="timeline-wrapper" style={{ marginBottom: '6rem' }}>
-          <div className="timeline-track-gray"></div>
-          <div className="timeline-track-blue"></div>
-
-          {/* Project Fantasy */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
-                <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>Project Fantasy</h3>
-                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>Game UI & Technical Art (Unreal Engine)</p>
-                  <p>- Designed gamepad/keyboard settings screens and an ability HUD for a team-built Unreal Engine action game.</p>
-                  <p>- Painted character skin weights, retextured an enemy to match the art style, and built a master decal material system for environments.</p>
-                  <p>- Collaborated across art, programming, production, and game design teams through a shared GitHub workflow.</p>
-
-                  <Link to="/work/project-fantasy" style={subtleLinkStyle}>View Project →</Link>
-                </div>
-            </div>
-          </div>
-
-          {/* Book-It Wayfinding Kiosk */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
-                <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>Book-It: Library Wayfinding Kiosk</h3>
-                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>UX Research & UI Design</p>
-                  <p>- Conducted an on-site observation study and competitor analysis to identify how visitors search for books.</p>
-                  <p>- Created a user journey map, iterated wireframes through critique, and designed the Book-It brand and style guide.</p>
-                  <p>- Delivered a high-fidelity kiosk prototype in Figma with shelf highlighting and a "Call a Librarian" feature.</p>
-
-                  <Link to="/work/wayfinding-kiosk" style={subtleLinkStyle}>Read Case Study →</Link>
-                </div>
-            </div>
-          </div>
-
-          {/* Patient Portal */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
-                <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>Mobile Patient Portal</h3>
-                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>UX/UI Design & Prototyping</p>
-                  <p>- Designed a mobile-first appointment booking flow for a healthcare portal concept, built around a user persona.</p>
-                  <p>- Built an interactive Figma prototype with component states, a provider carousel, and an animated confirmation.</p>
-
-                  <Link to="/work/patient-portal" style={subtleLinkStyle}>Read Case Study →</Link>
-                </div>
-            </div>
-          </div>
-
-          {/* Ourion */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
-                <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>Ourion</h3>
-                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>Computer Vision Startup</p>
-                  <p>- Developed a machine learning software solution designed to automate the identification and categorization of recyclable materials to improve waste management efficiency.</p>
-                  <p>- Built real-time recognition models using Python and OpenCV to accurately identify plastics (PET, HDPE), paper, glass, and aluminum.</p>
-                  <p>- Designed and hosted a frontend web app to allow users to check recycling information for free.</p>
-                </div>
-            </div>
-          </div>
-
-          {/* uniSource */}
-          <div className="timeline-item">
-            <div className="timeline-marker"><div className="timeline-dot"></div></div>
-            <div className="timeline-content">
-                <div className="project-card">
-                  <h3 style={{ marginBottom: '0.2rem' }}>uniSource</h3>
-                  <p style={{ color: '#666', fontStyle: 'italic', marginBottom: '1rem', marginTop: 0 }}>Full Stack Web Platform</p>
-                  <p>- Developed a centralized web platform to unify fragmented course and curriculum data for the Computer Science department.</p>
-                  <p>- Established a "single source of truth" for all academic program information, to eliminate data inconsistencies across systems.</p>
-                  <p>- Engineered features to automatically generate HTML fragments for public-facing web pages, streamlining content updates.</p>
-                  <p>- Built logic to detect and report discrepancies between local data and institutional databases.</p>
-                  <p>- Implemented secure authentication and role-based authorization for staff and administrators.</p>
-                </div>
-            </div>
-          </div>
+        <div style={{ textAlign: 'center', marginBottom: '6rem' }}>
+          <Link to="/work" className="cta-button" style={{ background: '#7C9ED9', color: '#fff' }}>
+            View All Work →
+          </Link>
         </div>
-
 
         {/* Call-To-Action & Footer */}
         <div className="container footer-cta-container">

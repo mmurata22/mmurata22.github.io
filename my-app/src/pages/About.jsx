@@ -20,7 +20,7 @@ const About = () => {
             Developer • Designer • Researcher
           </h3>
           <p className="lead-text" style={{ fontSize: '1.1rem', marginTop: '1.5rem' }}>
-            I am currently an undergraduate at Lehigh University, blending Computer Science with an Art & Design minor to build digital experiences that feel human.
+            I am currently an undergraduate at Lehigh University, blending Computer Science with a Graphic Design minor to build digital experiences that feel human.
           </p>
           <p style={{ lineHeight: '1.6', color: '#555' }}>
             I believe technology works best when it's invisible. Whether I'm building VR environments for empathy research or full-stack web apps, my goal is to solve complex problems with intuitive, user-focused design.
@@ -134,7 +134,7 @@ const About = () => {
           When I'm not coding, I'm usually exploring the physical side of creativity. 
         </p>
         <p>
-           I pursue an Art & Design minor because I believe the best engineering comes from understanding aesthetics. 
+           I pursue a Graphic Design minor because I believe the best engineering comes from understanding aesthetics. 
            Whether it's photogrammetry scanning of bronze sculptures (like "The Bronze Arch") or experimenting with 3D printing, 
            I love turning digital concepts into physical reality.
         </p>

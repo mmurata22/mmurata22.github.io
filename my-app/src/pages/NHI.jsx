@@ -21,7 +21,7 @@ const NHI = () => {
       {/* --- ACCESS NOTE --- */}
       <div className="disclaimer-banner" style={{ background: '#f8f9fa', padding: '1rem', borderRadius: '8px', marginBottom: '2rem', borderLeft: '4px solid #666' }}>
         <p style={{ margin: 0, fontSize: '0.9rem', color: '#555' }}>
-          <strong>Note:</strong> Work produced in Lehigh's Nano | Human Interfaces Lab is internal research property.
+          <strong>Note:</strong> Work produced in Lehigh's Nano|Human Interfaces Lab is internal research property.
           Project repositories and live builds are not publicly available outside institutional members.
         </p>
       </div>
@@ -31,7 +31,7 @@ const NHI = () => {
         <span className="client-name">Lehigh University / NHI Lab</span>
         <h1 className="page-title">Nano|Human Interfaces Lab</h1>
         <p className="lead-text">
-          Lehigh University’s Nano | Human Interfaces Presidential Initiative is an innovative response to a bold challenge 
+          Lehigh University’s Nano|Human Interfaces Presidential Initiative is an innovative response to a bold challenge 
           embracing a new mindset and establishing cutting-edge capabilities for propelling Lehigh to the world stage as a leading institution.
         </p>
       </header>

@@ -18,7 +18,7 @@ const NHIProject1 = () => {
 
       {/* HERO HEADER */}
       <header className="case-study-hero">
-        <span className="client-name">Lehigh University / NanoHuman Interfaces Lab</span>
+        <span className="client-name">Lehigh University / Nano|Human Interfaces Lab</span>
         <h1 className="page-title">Digital Heritage: The Bronze Chinese Arch</h1>
         <p className="lead-text">
           A cross-departmental initiative to digitize historical artifacts. 

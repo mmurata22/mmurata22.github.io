@@ -158,7 +158,7 @@ const Work = () => {
             </div>
             <div className="wide-card-content">
               <h3>Sera.io</h3>
-              <span className="role-tag">Software Engineering Intern</span>
+              <span className="role-tag">Frontend Web Developer Intern</span>
               <p>
                 Frontend development for a B2B SaaS platform.
                 Built responsive React front-end components for client management.
@@ -283,7 +283,7 @@ const Work = () => {
               />
             </div>
             <div className="wide-card-content">
-              <h3>NanoHuman Interfaces</h3>
+              <h3>Nano|Human Interfaces</h3>
               <span className="role-tag">XR Developer</span>
               <p>
                 Developed AR/VR scanning workflows for the HoloLens, optimizing high-poly 
@@ -298,11 +298,11 @@ const Work = () => {
             <div className="wide-card-image">
               <img 
                 src={RIVRTeamMeeting} 
-                alt="RIVR Team Meeting" 
+                alt="RiVR Team Meeting" 
               />
             </div>
             <div className="wide-card-content">
-              <h3>RIVR Lab</h3>
+              <h3>RiVR Lab</h3>
               <span className="role-tag">VR Developer</span>
               <p>
                 Created educational immersive experiences to introduce students to VR technology 

@@ -29,7 +29,7 @@ const Sera = () => {
           Sera is a smart budgeting platform that analyzes spending history to automate debt reduction for users drowning in fragmented financial data.
         </p>
         <p>
-          As a frontend developer intern, I worked on the UI layer. This included building onboarding flows, data visualization dashboards, and a landing page redesign using React, TypeScript, and Tailwind CSS. I integrated Recharts for interactive financial charts and Sonner for real-time notifications, and resolved UX bugs that had been blocking core user flows.
+          As a frontend web developer intern, I worked on the UI layer. This included building onboarding flows, data visualization dashboards, and a landing page redesign using React, TypeScript, and Tailwind CSS. I integrated Recharts for interactive financial charts and Sonner for real-time notifications, and resolved UX bugs that had been blocking core user flows.
         </p>
       </header>
 
@@ -37,7 +37,7 @@ const Sera = () => {
       <div className="project-specs">
         <div className="spec-item">
           <h4>Role</h4>
-          <p>Software Developer Intern</p>
+          <p>Frontend Web Developer Intern</p>
         </div>
         <div className="spec-item">
           <h4>Stack</h4>
