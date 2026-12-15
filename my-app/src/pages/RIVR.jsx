@@ -27,7 +27,7 @@ const RIVR = () => {
       <div className="project-specs">
         <div className="spec-item">
           <h4>Role</h4>
-          <p>VR Developer & Website Maintainence</p>
+          <p>VR Developer & Website Maintenance</p>
         </div>
         <div className="spec-item">
           <h4>Tech Stack</h4>

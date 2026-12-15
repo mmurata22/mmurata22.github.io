@@ -105,7 +105,7 @@ const Sera = () => {
           <h2>Transition to Responsive Web</h2>
           <p>
             Sera targets a busy demographic often managing debt on the go. This required a strict mobile-first approach. 
-            I aided in transforming roughly half Sera's webapp into a responsive webapp, utilizing Tailwind CSS.
+            I aided in transforming roughly half of Sera's webapp into a responsive webapp, utilizing Tailwind CSS.
           </p>
         </section>
 

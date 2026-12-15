@@ -158,7 +158,7 @@ const SSI = () => {
         <section className="cs-section">  
           <h2>Implemented in VR Dorm Room</h2>
           <p>
-            These sets of UI animated instructions are designed to be usable across multiple instructional envvironments.
+            These sets of UI animated instructions are designed to be usable across multiple instructional environments.
           </p>
 
           <div className="image-full">

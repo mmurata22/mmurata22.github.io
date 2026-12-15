@@ -74,7 +74,7 @@ const About = () => {
         <div className="spec-item">
           <h4>Connect</h4>
           <p>
-            <a href="mailto:your.email@lehigh.edu" style={{ color: '#3a60ff', fontWeight: 'bold' }}>Email Me</a>
+            <a href="mailto:michele.h.murata@gmail.com" style={{ color: '#3a60ff', fontWeight: 'bold' }}>Email Me</a>
           </p>
         </div>
       </div>
@@ -131,7 +131,7 @@ const About = () => {
         </p>
         <p>
            I pursue an Art & Design minor because I believe the best engineering comes from understanding aesthetics. 
-           Whether it's photogrammetry scanning of bronze sculptures (like "The Bronze Arc") or experimenting with 3D printing, 
+           Whether it's photogrammetry scanning of bronze sculptures (like "The Bronze Arch") or experimenting with 3D printing, 
            I love turning digital concepts into physical reality.
         </p>
       </section>

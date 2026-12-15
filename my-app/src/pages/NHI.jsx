@@ -81,7 +81,7 @@ const NHI = () => {
               <div className="launch-card-content">
                 <h3>Digital Heritage: The Bronze Chinese Arch</h3>
                 <p>
-                   <strong>The Goal:</strong> Preserving a fragile ancient artifact for museum viewage, safely.
+                   <strong>The Goal:</strong> Preserving a fragile ancient artifact for safe museum viewing.
                 </p>
                 <p>
                    <strong>My Contribution:</strong> I created an AR experience including this artifact with interactive controls.

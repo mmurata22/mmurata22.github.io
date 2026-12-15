@@ -94,7 +94,7 @@ const Work = () => {
     },
     {
       id: 'Chocolate-Product-Design',
-      title: 'Chcolate Product Design',
+      title: 'Chocolate Product Design',
       caption: 'Premium chocolate featuring a garden window with unique flora.',
       img: Chocolate
     },

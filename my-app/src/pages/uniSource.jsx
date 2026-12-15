@@ -189,7 +189,7 @@ const UniSource = () => {
         <p>
             Technical highlights included writing custom data-scraping capabilities to receive one source 
             of information, receiving CSV information from ARGOS and CIM, creating Jinja templating
-            for html fragmentation to be dsiplayed on an external iframe, and re-structuring of the 
+            for html fragmentation to be displayed on an external iframe, and re-structuring of the 
             pre-existing database.
         </p>
       </section>

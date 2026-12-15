@@ -204,7 +204,7 @@ const Ourion = () => {
 Computer Vision: Analyzes for more info if the initial barcode info is not specific.
 Ex: the bottle is transparent, therefore, it is likely a PET bottle.
 Ex: the reflectiveness of a package makes it likely an aluminum or metal product
-Ex: The material matte and may be paper
+Ex: The material is matte and may be paper
 
 = weight based scoring system
 
@@ -212,7 +212,7 @@ Multi-Channel Filtering Logic
 
 Channel A: Optical CV Indicators
 Ex: Transparency; If true -> +5 points for PET
-Ex: Color: If while/opaque -> +5 points for HDPE
+Ex: Color: If white/opaque -> +5 points for HDPE
 Ex: Shape: If bottle -> +3 points for PET/HDPE
 If Tub/Cup -> +3 points for PP
 
@@ -229,14 +229,14 @@ Consumption Friendly: If category is beverage, there is a high likelihood of it 
 Handle “Unrecognizable” Red Flag
 Blacklist filter
 Bio-degradable, compostable, film, wrapper, pouch, styrofoam, PS
-Flexible packages like a chip back auto-goes into trash/special handling
+Flexible packages like a chip bag auto-goes into trash/special handling
 `}
           </CodeBlock>
         </section>
 
         <section className="cs-section">
           <h2>Municipal Recycling Data Standardization</h2>
-          <p>Recycling rules vary wildly between municipalitiesl, like what's accepted, how it needs to be prepped, even what counts as 'plastic' differs from city to city. There's no standardized way to compare or query this data.</p>
+          <p>Recycling rules vary wildly between municipalities, like what's accepted, how it needs to be prepped, even what counts as 'plastic' differs from city to city. There's no standardized way to compare or query this data.</p>
           <p>I designed a structured schema to normalize recycling guidelines across municipalities by breaking each material category (Plastic, Metal, Glass, Organic, etc.) into consistent fields: allowed items, disallowed items, and special handling instructions.</p>
           <p>Each entry is parsed into a consistent [ALLOWED / NOT_ALLOWED / SPECIAL_INSTRUCTIONS] format, making it possible to programmatically compare rules across cities (like Bethlehem vs. Allentown) instead of manually cross-referencing municipal PDFs and web pages.</p>
 
@@ -257,7 +257,7 @@ https://www.bethlehem-pa.gov/Community-Economic-Development/Recycling/Residentia
 OVERALL_SPECIAL_INSTRUCTIONS: [NO CARDBOARD BOXES, PLASTIC OR PAPER BAGS TO BE USED FOR STORAGE OF MATERIALS, All materials are to be placed in containers loose. NO BOOKS (hard or soft cover)]
 
 METAL:
-ALLOWED: [Aluminum, tin, steel, bimetalic, aerosol cans formed aluminum containers]
+ALLOWED: [Aluminum, tin, steel, bimetallic, aerosol cans formed aluminum containers]
 If metal, NOT_ALLOWED: [toxic materials, flammable materials, paint cans]
 
 GLASS:
@@ -278,7 +278,7 @@ ALLOWED: [Newspapers, Magazines, Catalogs, Shiny paper, Paper bags, Phone books,
 NOT_ALLOWED: [Scratchpaper with cardboard backing, writing tablets with cardboard backing, shiny junk mail]
 
 Corrugated cardboard boxes – 
-SPEICAL_INSTRUCTIONS:  [Flatten and put in container loose. If there is too much to put in container, flatten in bundles no larger than 2’ X 4’ and tie with string.]
+SPECIAL_INSTRUCTIONS:  [Flatten and put in container loose. If there is too much to put in container, flatten in bundles no larger than 2’ X 4’ and tie with string.]
 NOT_ALLOWED: [tape, wax coated cardboard]
 
 Flatboard
@@ -316,7 +316,7 @@ If find the word non, not, without, then must be an unallowed/special instructio
           <p>
             This project reinforced the importance of a well-structured development workflow and the value of containerization in ensuring consistent deployments. 
             It also highlighted the significance of maintaining a clear separation of concerns between the frontend and backend, which contributed to a more maintainable and scalable codebase.
-            Ourion helped me gain experience in running cross-disciplindary projects that combine both technical and business considerations.
+            Ourion helped me gain experience in running cross-disciplinary projects that combine both technical and business considerations.
           </p>
         </section>
       </div>

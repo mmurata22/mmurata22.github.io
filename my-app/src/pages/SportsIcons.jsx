@@ -26,7 +26,7 @@ const SportsIcons = () => {
         <span className="client-name">Graphic Design & Iconography</span>
         <h1 className="page-title">Sports Iconography Set</h1>
         <p className="lead-text">
-          An exploration in creating simple iconograph that conveys a readable message. This project focuses on displaying 
+          An exploration in creating simple iconography that conveys a readable message. This project focuses on displaying 
           human motion in sports, while also retaining an air of uniqueness, deviating from the curvy flow of action and
           pushing onto the idea of blockiness.
         </p>
@@ -49,7 +49,7 @@ const SportsIcons = () => {
         <h2>The Challenge</h2>
         <p>
           Designing iconography's biggest challenge is creating an image that is universally understood. Instead of relying on type
-          or context from other imagery, the icon alone must stand on it's own to convey the message. This project focused on
+          or context from other imagery, the icon alone must stand on its own to convey the message. This project focused on
           going beyond language and relying on a shared fundamental way of communicating with each other - imagery!
         </p>
       </section>
@@ -89,13 +89,13 @@ const SportsIcons = () => {
           Beyond weightlifting, another set of sports icons consisted of swimming. Swimming, being fluid and motionful, is 
           completely different from the blocky and rigid forms of weightlifting. However, the idea behind these sports
           icons was to be blocky and geometric. Utilizing the unique form of diving, I explored different ways to convey
-          diving, and ended up with this complex, tangled forms of limbs that was unique and abstract, yet still readable as a diver.
+          diving, and ended up with these complex, tangled forms of limbs that were unique and abstract, yet still readable as a diver.
         </p>
 
         <div className="image-full" style={{ marginBottom: '2rem' }}>
            <img 
              src={processImg1} 
-             alt="Iterations of a hand using a spray bottle." 
+             alt="Swim and dive icon iterations alongside the weightlifting set." 
              style={{ border: '1px solid #eee', borderRadius: '4px' }} 
            />
            <p className="caption">Developing the swim iconography, alongside the weightlifting icons.</p>
@@ -113,7 +113,7 @@ const SportsIcons = () => {
         <div className="image-full">
            <img 
              src={processImg5} 
-             alt="Final iconogrpahy." 
+             alt="Final iconography." 
              style={{ border: '1px solid #eee', borderRadius: '4px' }} 
            />
            <p className="caption">Final iconography.</p>

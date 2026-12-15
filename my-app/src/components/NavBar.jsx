@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLocation, Link } from 'react-router-dom';
-import './Navbar.css';
+import './NavBar.css';
 
 // 1. Import BOTH logos
 import myLogo from '../assets/MyLogo.png';         // The white/color one for Home
