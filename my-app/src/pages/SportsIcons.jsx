@@ -5,11 +5,11 @@ import { Link } from 'react-router-dom';
 import './SSI.css'; 
 
 // --- ASSETS ---
-import processImg1 from '../assets/pictograph_play-1.png';
-import processImg2 from '../assets/pictograph_play-2.png';
-import processImg3 from '../assets/pictograph_play-3.png';
-import processImg4 from '../assets/pictograph_play-4.png';
-import processImg5 from '../assets/DeGuzmanMurata_pictograph_drafts.png';
+import processImg1 from '../assets/pictograph_play-1.jpg';
+import processImg2 from '../assets/pictograph_play-2.jpg';
+import processImg3 from '../assets/pictograph_play-3.jpg';
+import processImg4 from '../assets/pictograph_play-4.jpg';
+import processImg5 from '../assets/DeGuzmanMurata_pictograph_drafts.jpg';
 
 const SportsIcons = () => {
   

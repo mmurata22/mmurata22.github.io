@@ -8,11 +8,11 @@ import grayWhiteUIBlue from '../assets/GrayWhiteUI Blue.png';
 import greenUI from '../assets/GreenUI.png';
 import finalUI from '../assets/BlackWhiteTransparentUI.png';
 import clickSketch from '../assets/Click.png';
-import UIinVR from '../assets/SSI_UI.png';
+import UIinVR from '../assets/SSI_UI.jpg';
 
 // Videos
-import animation1 from '../assets/Knock_UI.mov';
-import animation2 from '../assets/Walk-UI.mov';
+import animation1 from '../assets/Knock_UI.mp4';
+import animation2 from '../assets/Walk-UI.mp4';
 
 const SSI = () => {
   return (
@@ -179,16 +179,16 @@ const SSI = () => {
             
             <div className="video-container">
               <video controls width="100%" style={{ borderRadius: '8px', boxShadow: '0 4px 12px rgba(0,0,0,0.1)' }}>
-                <source src={animation1} type="video/quicktime" />
-                <p>Your browser does not support the video tag. Please try Safari or convert to MP4.</p>
+                <source src={animation1} type="video/mp4" />
+                <p>Your browser does not support the video tag.</p>
               </video>
               <p className="caption">Animation 01: Knock UI Trigger</p>
             </div>
 
             <div className="video-container">
               <video controls width="100%" style={{ borderRadius: '8px', boxShadow: '0 4px 12px rgba(0,0,0,0.1)' }}>
-                <source src={animation2} type="video/quicktime" />
-                <p>Your browser does not support the video tag. Please try Safari or convert to MP4.</p>
+                <source src={animation2} type="video/mp4" />
+                <p>Your browser does not support the video tag.</p>
               </video>
               <p className="caption">Animation 02: Walk UI Interaction</p>
             </div>

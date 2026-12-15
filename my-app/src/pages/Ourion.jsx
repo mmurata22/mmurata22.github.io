@@ -5,7 +5,7 @@ import './SSI.css'; // Reusing your standard case study CSS
 // --- ASSETS ---
 // Save your Figma screenshots or App screenshots to assets folder
 import ourionHero from '../assets/Ourion Front Page.png';
-import figmaDesign from '../assets/Ourion Figma.png'; 
+import figmaDesign from '../assets/Ourion Figma.jpg'; 
 import process from '../assets/Ourion Process.png';
 import architecture from '../assets/Desired Ourion Architecture.png';
 

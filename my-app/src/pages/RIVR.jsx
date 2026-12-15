@@ -4,9 +4,9 @@ import { Link } from 'react-router-dom';
 // --- ASSETS ---
 // Ideally, take a screenshot of "Watershed Explorers" and name it 'Watershed-Screenshot.png'
 // For now, I'll reuse your existing variable names or use placeholders.
-import lgsScreenshot from '../assets/LGS-Screenshot.png'; 
+import lgsScreenshot from '../assets/LGS-Screenshot.jpg'; 
 import drupalImage from '../assets/ELI LAB.jpeg'
-import WaterShedImage from '../assets/waterShed.png'
+import WaterShedImage from '../assets/WaterShed.jpg'
 // import watershedScreenshot from '../assets/Watershed-Screenshot.png'; // <--- Uncomment when you have it
 
 const RIVR = () => {

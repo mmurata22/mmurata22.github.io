@@ -7,7 +7,7 @@ import './SSI.css'; // Uses the standard Case Study styling
 // --- ASSETS ---
 // import archScanRaw from '../assets/Arch-Scan-Raw.png';
 // import pedestalModel from '../assets/Pedestal-Blender.png';
-import archVideo from '../assets/aero_recording (16).mp4';
+import archVideo from '../assets/aero-recording.mp4';
 import pedastal from '../assets/pedastal Rotation Crop.gif'
 import arch from '../assets/Chinese Arc Gif Crop.gif'
 
